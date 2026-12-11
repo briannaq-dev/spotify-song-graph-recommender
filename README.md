@@ -26,3 +26,6 @@ python spoti.py     # needs spotify.csv (not included) in the same folder
 Then copy `songs.csv` and `edges.csv` into Neo4j's import folder and run the load and recommendation queries from `neo4j-queries.pdf`.
 
 The source dataset (`spotify.csv`, about 20 MB) is not included.
+
+## Related
+[SpotiRecs](https://github.com/TamidNu/SpotiRecs) is a team project of mine (TAMID at Northeastern) that recommends songs by "vibe" with a machine learning model behind a React and Flask web app.
